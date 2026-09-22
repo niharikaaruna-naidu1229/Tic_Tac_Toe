@@ -4,7 +4,7 @@ A simple and interactive **Tic-Tac-Toe game** developed in Python and also imple
 
 ## 🚀 Live Demo
 
-👉 **[Play Tic-Tac-Toe Online](https://niharikaaruna-naidu1229.github.io/Tic-Tac-Toe/)**
+👉 **[Play Tic-Tac-Toe Online](https://niharikaaruna-naidu1229.github.io/Tic_Tac_Toe/)**
 
 No installation is required. Open the link and start playing directly in your browser.
 
